@@ -7,9 +7,7 @@ authors = [
     { name = "wangmu0115", email = "wangmu8889@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = [
-    "fastapi[standard-no-fastapi-cloud-cli]>=0.166.0",
-]
+dependencies = []
 
 [project.scripts]
 handsonpython = "handsonpython:main"
