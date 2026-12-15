@@ -7,10 +7,12 @@ authors = [
     { name = "wangmu0115", email = "wangmu8889@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "mcp[cli]>=2.3.0",
+]
 
 [project.scripts]
-handsonmcp = "handsonmcp:main"
+weather = "handsonmcp.weather:main"
 
 [build-system]
 requires = ["uv_build>=0.12.15,<0.13.0"]
